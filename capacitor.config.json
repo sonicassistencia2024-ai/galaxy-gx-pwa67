@@ -1,0 +1,11 @@
+{
+  "appId": "com.amigos.avisos",
+  "appName": "Avisos Sonoros",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": ["sound", "alert"]
+    }
+  }
+}
